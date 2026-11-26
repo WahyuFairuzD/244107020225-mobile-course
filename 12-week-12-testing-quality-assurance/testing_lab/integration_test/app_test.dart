@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:testing_lab/main.dart';
@@ -9,9 +9,7 @@ void main() {
 
   testWidgets('Complete task creation flow', (tester) async {
     await tester.pumpWidget(
-      MaterialApp(
-        home: TaskPage(repository: FakeTaskRepository()),
-      ),
+      MaterialApp(home: TaskPage(repository: FakeTaskRepository())),
     );
 
     await tester.pumpAndSettle();

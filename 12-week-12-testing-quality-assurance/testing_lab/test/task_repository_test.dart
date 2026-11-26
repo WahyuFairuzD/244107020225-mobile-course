@@ -39,10 +39,7 @@ void main() {
     test('throws an error when loading tasks fails', () async {
       repository.shouldFail = true;
 
-      await expectLater(
-        repository.getTasks(),
-        throwsA(isA<Exception>()),
-      );
+      await expectLater(repository.getTasks(), throwsA(isA<Exception>()));
     });
 
     test('throws an error when adding task fails', () async {
