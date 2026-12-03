@@ -15,7 +15,7 @@ void main() {
   late SyncService syncService;
 
   setUp(() async {
-    final db = await openNotesDb();
+    final db = await openNotesDb(); 
 
     await db.delete('notes');
 
